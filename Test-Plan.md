@@ -1,13 +1,51 @@
+## Project
+The following projects can be used **(but not limited to)**:
+1. Junit4: https://github.com/checkstyle/checkstyle
+2. Junit5: https://github.com/junit-team/junit5-samples
+3. TestNG: http://www.mkyong.com/wp-content/uploads/2014/01/TestNG-Spring-Example.zip
+
 ## Basic
 
 1. Open a Java project folder
 2. Open a Java file
 3. Check if the extension will be activated.
-  - Explorer view will be shown.
-  - A new output channel `Java Test Runner` will be created.
+    1. Explorer view will be shown.
+    2. A new output channel `Java Test Runner` will be created.
 
-## Test Explorer
+## Test Explorer - UI
 1. The explorer should perform as lazy-load behavior: only load the children nodes if the parent nodes are expanded.
-2. The nodes should all be sorted alphabetically
-3. The hierarchy should be correct
-4. Click on the class level node, the editor should jump to the correct position of the source file.
+2. The nodes should all be sorted alphabetically.
+3. The hierarchy should be correct - Both for Single-Root or Multi-Root scenarios.
+4. Click on the class/method level node, the editor should jump to the correct position of the source file.
+5. Update/Delete/Create test code, the explorer should be updated accordingly.
+
+## Test Explorer - Run Test
+TBD
+
+## Code Lens
+1. Code Lens should be shown at the following places:
+    1. Test Methods (Annotated with `@Test`).
+    2. Classes which contains test methods.
+2. By default, the Code Lens Contains following actions:
+    1. `Run Test`
+    2. `Debug Test`
+3. After tests are run, a new status icon should be added as the third Code Lens action.
+4. Click `Run Test` will run the tests
+5. Click `Debug Test` will debug tests
+6. Click the status icon should show the Test Report
+
+## Test Report
+TBD
+
+## Test Status Bar
+1. Should show `Running Tests...` during running.
+2. When the status bar is showing `Running Tests...`, click it should open the output channel.
+3. After running/debugging tests, the status bar should show the result.
+4. Click the result, will open the Test Report.
+
+## Cancel the running job
+1. start a test run that lasts for a long period, for example, add `Thread.sleep` in your test.
+2. click `Cancel` button on the notification message, the running job should be stopped.
+
+## Run With Configuration
+TBD
