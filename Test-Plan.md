@@ -21,9 +21,14 @@ The following projects can be used **(but not limited to)**:
 6. The explorer can be refreshed if the user clicks refresh in either `navigation bar` or `context menu`.
 
 ## Test Explorer - Run Test
-1. There is an action called `run test` in both `navigation bar` or `context menu`.
-    1. Click `run test`, all the tests under that node will be run.
-    2. In the notification window at the left-bottom side, it will first show `searching test items...`, then `running tests...`
+1. There is an action called `run test` in both `navigation bar` or `context menu`. In other words, the tests can be run in the following level:
+    1. Workspace Root
+    2. Workspace Folder
+    3. Package
+    4. Class/Inner Class
+    5. Method
+1. After executing `run tests`, all the tests under the target node will be run.
+2. After executing `run tests`, in the notification window at the left-bottom side, it will first show `searching test items...`, then `running tests...`
 
 ## Code Lens
 1. Code Lens should be shown at the following places:
