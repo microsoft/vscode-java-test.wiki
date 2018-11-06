@@ -18,9 +18,12 @@ The following projects can be used **(but not limited to)**:
 3. The hierarchy should be correct - Both for Single-Root or Multi-Root scenarios.
 4. Click on the class/method level node, the editor should jump to the correct position of the source file.
 5. Update/Delete/Create test code, the explorer should be updated accordingly.
+6. The explorer can be refreshed if the user clicks refresh in either `navigation bar` or `context menu`.
 
 ## Test Explorer - Run Test
-TBD
+1. There is an action called `run test` in both `navigation bar` or `context menu`.
+    1. Click `run test`, all the tests under that node will be run.
+    2. In the notification window at the left-bottom side, it will first show `searching test items...`, then `running tests...`
 
 ## Code Lens
 1. Code Lens should be shown at the following places:
@@ -29,7 +32,7 @@ TBD
 2. By default, the Code Lens Contains following actions:
     1. `Run Test`
     2. `Debug Test`
-3. After tests are run, a new status icon should be added as the third Code Lens action.
+3. After tests are run, a new status icon should be added as the third Code Lens action. For those tests that have not been run, the status icon should not be shown for it.
 4. Click `Run Test` will run the tests
 5. Click `Debug Test` will debug tests
 6. Click the status icon should show the Test Report
