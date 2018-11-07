@@ -28,7 +28,7 @@ The following projects can be used **(but not limited to)**:
     4. Class/Inner Class
     5. Method
 1. After executing `run tests`, all the tests under the target node will be run.
-2. After executing `run tests`, in the notification window at the left-bottom side, it will first show `searching test items...`, then `running tests...`
+2. After executing `run tests`, in the notification window at the right-bottom side, it will first show `searching test items...`, then `running tests...`
 
 ## Code Lens
 1. Code Lens should be shown at the following places:
