@@ -20,15 +20,15 @@ The following projects can be used **(but not limited to)**:
 5. Update/Delete/Create test code, the explorer should be updated accordingly.
 6. The explorer can be refreshed if the user clicks refresh in either `navigation bar` or `context menu`.
 
-## Test Explorer - Run Test
-1. There is an action called `run test` in both `navigation bar` or `context menu`. In other words, the tests can be run in the following level:
+## Test Explorer - Run/Debug Test
+1. There are actions called `run test`/`debug tests` in both `navigation bar` or `context menu`. In other words, the tests can be run/debug in the following level:
     1. Workspace Root
     2. Workspace Folder
     3. Package
     4. Class/Inner Class
     5. Method
-1. After executing `run tests`, all the tests under the target node will be run.
-2. After executing `run tests`, in the notification window at the right-bottom side, it will first show `searching test items...`, then `running tests...`
+2. After executing `run tests`/`debug tests`, all the tests under the target node will be run.
+3. After executing `run tests`/`debug tests`, in the notification window at the right-bottom side, it will first show `searching test items...`, then `running tests...`
 
 ## Code Lens
 1. Code Lens should be shown at the following places:
@@ -43,7 +43,11 @@ The following projects can be used **(but not limited to)**:
 6. Click the status icon should show the Test Report
 
 ## Test Report
-TBD
+1. When there is more than one result, the reports will have a filter button: `All tests`, `Passed`, `Failed`. All of them can filter the results correctly.
+2. Test report theme updates when the user changes the color theme.
+3. The report can auto-update if the user reruns the tests and get different results.
+4. The test report is read-only. (Not prompt saving when closing it).
+5. Can config the report position through `java.test.report.position`
 
 ## Test Status Bar
 1. Should show `Running Tests...` during running.
