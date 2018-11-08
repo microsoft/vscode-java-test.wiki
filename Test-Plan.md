@@ -60,4 +60,10 @@ The following projects can be used **(but not limited to)**:
 2. click `Cancel` button on the notification message, the running job should be stopped.
 
 ## Run With Configuration
-TBD
+1. Run tests from test explorer: `Run With Configuration`. For env variables, check `System.getenv()` works.
+2. Run tests from test explorer: `Debug With Configuration`.
+    1. For env variables, check `System.getenv()` works.
+    2. Check variable evaluation works.
+3. Check default configuration works fine
+    1. Edit test configuration, fill in `default` section with the name of the config that you specify as the default configuration.
+    2. Click `Run Test` in Code Lens, verify the default configuration is picked(e.g. set up working directory in the config)
