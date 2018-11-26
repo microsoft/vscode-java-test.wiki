@@ -15,10 +15,11 @@ The following projects can be used **(but not limited to)**:
 ## Test Explorer - UI
 1. The explorer should perform as lazy-load behavior: only load the children nodes if the parent nodes are expanded.
 2. The nodes should all be sorted alphabetically.
-3. The hierarchy should be correct - Both for Single-Root or Multi-Root scenarios.
-4. Click on the class/method level node, the editor should jump to the correct position of the source file.
-5. Update/Delete/Create test code, the explorer should be updated accordingly.
-6. The explorer can be refreshed if the user clicks refresh in either `navigation bar` or `context menu`.
+3. If the method has annotated with `@DisplayName` (a JUnit 5 annotation), the node will using the annotation value as it's display name.
+4. The hierarchy should be correct - Both for Single-Root or Multi-Root scenarios.
+5. Click on the class/method level node, the editor should jump to the correct position of the source file.
+6. Update/Delete/Create test code, the explorer should be updated accordingly.
+7. The explorer can be refreshed if the user clicks refresh in either `navigation bar` or `context menu`.
 
 ## Test Explorer - Run/Debug Test
 1. There are actions called `run test`/`debug tests` in both `navigation bar` or `context menu`. In other words, the tests can be run/debug in the following level:
