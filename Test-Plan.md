@@ -1,11 +1,11 @@
 ## Project
 The following projects can be used **(but not limited to)**:
-1. Junit4: https://github.com/checkstyle/checkstyle
-2. Junit5: https://github.com/junit-team/junit5-samples
-3. TestNG: http://www.mkyong.com/wp-content/uploads/2014/01/TestNG-Spring-Example.zip
+* Junit4: https://github.com/checkstyle/checkstyle
+* Junit5: https://github.com/junit-team/junit5-samples
+* TestNG: http://www.mkyong.com/wp-content/uploads/2014/01/TestNG-Spring-Example.zip
 
 ### Other projects that could be used for testing (mentioned by other users):
-1. https://github.com/angelozerr/lsp4xml
+* https://github.com/angelozerr/lsp4xml
 
 ## Basic
 
