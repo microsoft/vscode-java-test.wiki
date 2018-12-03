@@ -48,7 +48,7 @@ The following projects can be used **(but not limited to)**:
 6. Click the status icon should show the Test Report
 
 ## Test Report
-1. When there is more than one result, the reports will have a filter button: `All tests`, `Passed`, `Failed`. All of them can filter the results correctly.
+1. Only show the filter button when necessary. For example, the `Failed` button will appear only when there are failed tests. All of them can filter the results correctly.
 2. Test report theme updates when the user changes the color theme.
 3. The report can auto-update if the user reruns the tests and get different results.
 4. The test report is read-only. (Not prompt saving when closing it).
