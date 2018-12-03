@@ -52,7 +52,8 @@ The following projects can be used **(but not limited to)**:
 2. Test report theme updates when the user changes the color theme.
 3. The report can auto-update if the user reruns the tests and get different results.
 4. The test report is read-only. (Not prompt saving when closing it).
-5. Can config the report position through `java.test.report.position`
+5. The methods are categorized by classes.
+6. Can config the report position through `java.test.report.position`
 
 ## Test Status Bar
 1. Should show `Running Tests...` during running.
