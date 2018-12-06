@@ -66,6 +66,10 @@ The following projects can be used **(but not limited to)**:
 1. start a test run that lasts for a long period, for example, add `Thread.sleep` in your test.
 2. click `Cancel` button on the notification message, the running job should be stopped.
 
+## Logs
+1. Can trigger command `Java: Show Test Output` to open the output channel.
+2. Can trigger command `Java: Open Test Runner Log` to show the log file.
+
 ## Run With Configuration
 1. Run tests from test explorer: `Run With Configuration`. For env variables, check `System.getenv()` works.
 2. Run tests from test explorer: `Debug With Configuration`.
