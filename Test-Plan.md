@@ -9,6 +9,11 @@ The following projects can be used **(but not limited to)**:
   * https://github.com/spring-projects/spring-boot/tree/master/spring-boot-samples/spring-boot-sample-testng
   * http://www.mkyong.com/wp-content/uploads/2014/01/TestNG-Spring-Example.zip
 
+## Version
+
+1. Check the version is equal to the current milestone.
+2. Check the changelog has the right version and no typo.
+
 ## Basic
 
 1. Open a Java project folder
