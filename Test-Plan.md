@@ -2,7 +2,7 @@
 The following projects can be used **(but not limited to)**:
 * Junit4:
   * https://github.com/angelozerr/lsp4xml
-  * https://github.com/checkstyle/checkstyle
+  * https://github.com/Microsoft/todo-app-java-on-azure
 * Junit5:
   * https://github.com/junit-team/junit5-samples
 * TestNG:
