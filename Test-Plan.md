@@ -21,6 +21,7 @@ The following projects can be used **(but not limited to)**:
 3. Check if the extension will be activated.
     1. Explorer view will be shown.
     2. A new output channel `Java Test Runner` will be created.
+4. The startup activation time of the extension should no more than 1000ms.
 
 ## Test Explorer - UI
 1. The explorer should perform as lazy-load behavior: only load the children nodes if the parent nodes are expanded.
