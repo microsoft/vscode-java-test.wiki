@@ -77,10 +77,8 @@ The following projects can be used **(but not limited to)**:
 2. Can trigger command `Java: Open Test Runner Log` to show the log file.
 
 ## Run With Configuration
-1. Run tests from test explorer: `Run With Configuration`. For env variables, check `System.getenv()` works.
-2. Run tests from test explorer: `Debug With Configuration`.
-    1. For env variables, check `System.getenv()` works.
-    2. Check variable evaluation works.
-3. Check default configuration works fine
-    1. Edit test configuration, fill in `default` section with the name of the config that you specify as the default configuration.
-    2. Click `Run Test` in Code Lens, verify the default configuration is picked(e.g. set up the working directory in the config)
+1. When having non-empty setting for `java.test.config`, the extension should honor `java.test.config`, otherwise, if `java.test.config` is not set or is empty, the extension will try to read the `launch.test.json`
+2. If `launch.test.json` is read, the extension will show a message box, hinting that the user is using the deprecated configuration. The user can: `More details: View documents` or `Never show: Do not show this message any more`
+3. `java.test.config` could be either an array or an object
+4. If `java.test.config` is not empty, user will see an list to select the configuration
+5. After user selects the configuration, the extension will pop up a message box. The user can: `Yes: Set the selected config as default`, `No: Do nothing` or `Never show: Do not show this message any more`
