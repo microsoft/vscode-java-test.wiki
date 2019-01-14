@@ -76,7 +76,7 @@ The following projects can be used **(but not limited to)**:
 1. Can trigger command `Java: Show Test Output` to open the output channel.
 2. Can trigger command `Java: Open Test Runner Log` to show the log file.
 
-## Run With Configuration
+## [Run With Configuration](https://aka.ms/java-test-config)
 1. When having non-empty setting for `java.test.config`, the extension should honor `java.test.config`, otherwise, if `java.test.config` is not set or is empty, the extension will try to read the `launch.test.json`
 2. If `launch.test.json` is read, the extension will show a message box, hinting that the user is using the deprecated configuration. The user can: `More details: View documents` or `Never show: Do not show this message any more`
 3. `java.test.config` could be either an array or an object
