@@ -40,7 +40,7 @@ The following projects can be used **(but not limited to)**:
     4. Class/Inner Class
     5. Method
 2. After executing `run tests`/`debug tests`, all the tests under the target node will be run.
-3. After executing `run tests`/`debug tests`, in the notification window at the right-bottom side, it will first show `searching test items...`, then `running tests...`
+3. After executing `run tests`/`debug tests`, in the notification window at the right-bottom side, it will show the status of the current test tasks, such as: `searching test items...`, then `running tests...`
 
 ## Code Lens
 1. Code Lens should be shown at the following places:
@@ -76,6 +76,7 @@ The following projects can be used **(but not limited to)**:
 ## Logs
 1. Can trigger command `Java: Show Test Output` to open the output channel.
 2. Can trigger command `Java: Open Test Runner Log` to show the log file.
+3. User can set log level: `verbose`, `info`, `error`
 
 ## [Run With Configuration](https://aka.ms/java-test-config)
 1. When having non-empty setting for `java.test.config`, the extension should honor `java.test.config`, otherwise, if `java.test.config` is not set or is empty, the extension will try to read the `launch.test.json`
