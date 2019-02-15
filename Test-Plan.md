@@ -84,3 +84,4 @@ The following projects can be used **(but not limited to)**:
 3. `java.test.config` could be either an array or an object
 4. If `java.test.config` is not empty, user will see an list to select the configuration
 5. After user selects the configuration, the extension will pop up a message box. The user can: `Yes: Set the selected config as default`, `No: Do nothing` or `Never show: Do not show this message any more`
+6. The ${workspaceFolder} is available in `workdingDirectory`, `args`, `vmargs` and the value of entries in `env`
