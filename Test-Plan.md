@@ -85,3 +85,16 @@ The following projects can be used **(but not limited to)**:
 4. If `java.test.config` is not empty, user will see an list to select the configuration
 5. After user selects the configuration, the extension will pop up a message box. The user can: `Yes: Set the selected config as default`, `No: Do nothing` or `Never show: Do not show this message any more`
 6. The ${workspaceFolder} is available in `workdingDirectory`, `args`, `vmargs` and the value of entries in `env`
+
+## Test Discovery
+- For a Spring Boot project, if both `src/main/resource` and `src/test/resource` contain `application.properties` file, the test runner should pick the on in `src/test/resource`.
+- JUnit 4:
+  - org.junit.Test
+  - org.junit.experimental.theories.Theory
+  - org.junit.runner.RunWith (class level)
+- JUnit 5:
+  - org.junit.jupiter.api.Test
+  - org.junit.jupiter.params.ParameterizedTest
+  - org.junit.jupiter.api.RepeatedTest
+- TestNG:
+  - org.testng.annotations.Test
