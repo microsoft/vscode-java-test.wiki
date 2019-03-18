@@ -4,7 +4,7 @@ The following projects can be used **(but not limited to)**:
   * https://github.com/angelozerr/lsp4xml
   * https://github.com/bsaby/todo-app-java-on-azure/tree/testrunner
 * Junit5:
-  * https://github.com/junit-team/junit5-samples
+  * https://github.com/bsaby/junit5-samples/tree/testrunner
 * TestNG:
   * https://github.com/spring-projects/spring-boot/tree/master/spring-boot-samples/spring-boot-sample-testng
   * http://www.mkyong.com/wp-content/uploads/2014/01/TestNG-Spring-Example.zip
