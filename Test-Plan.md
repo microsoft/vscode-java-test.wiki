@@ -81,14 +81,17 @@ The following projects can be used **(but not limited to)**:
 
 ## [Run With Configuration](https://aka.ms/java-test-config)
 1. The extension will only honor the `java.test.config` if it exists.
-2. If `launch.test.json` is read, the extension will show a message box, hinting that the user is using the deprecated configuration. The user can: `More details: View documents` or `Never show: Do not show this message any more`
-3. `java.test.config` could be either an array or an object
-4. If `java.test.config` is not empty, user will see a list to select the configuration
-5. After the user selects the configuration, the extension will pop up a message box. The user can: `Yes: Set the selected config as default`, `No: Do nothing` or `Never show: Do not show this message any more`
-6. The ${workspaceFolder} is available in `workdingDirectory`, `args`, `vmargs` and the value of entries in `env`
+2. `java.test.config` could be either an array or an object
+3. If `java.test.config` is not empty, user will see a list to select the configuration
+4. After the user selects the configuration, the extension will pop up a message box. The user can: `Yes: Set the selected config as default`, `No: Do nothing` or `Never show: Do not show this message any more`
+5. The ${workspaceFolder} is available in `workdingDirectory`, `args`, `vmargs` and the value of entries in `env`
 
 ## Migrate deprecated `launch.test.json`
-Should be able to migrate the content in `launch.test.json` into the workspace setting.
+- Should be able to migrate the content in `launch.test.json` into the workspace setting.
+- After migration, user can:
+  - open setting
+  - remove deprecated files
+  - view more details
 
 ## Test Discovery
 - For a Spring Boot project, if both `src/main/resource` and `src/test/resource` contain `application.properties` file, the test runner should pick the on in `src/test/resource`.
