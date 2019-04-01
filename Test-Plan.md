@@ -87,7 +87,7 @@ The following projects can be used **(but not limited to)**:
 5. The ${workspaceFolder} is available in `workdingDirectory`, `args`, `vmargs` and the value of entries in `env`
 
 ## Migrate deprecated `launch.test.json`
-- Should be able to migrate the content in `launch.test.json` into the workspace setting.
+- Should be able to migrate the content in `launch.test.json` into the workspace setting, using `Java: Migrate Deprecated 'launch.test.json'`.
 - After migration, user can:
   - open setting
   - remove deprecated files
