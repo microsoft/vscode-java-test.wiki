@@ -10,6 +10,7 @@ The following projects can be used **(but not limited to)**:
   * http://www.mkyong.com/wp-content/uploads/2014/01/TestNG-Spring-Example.zip
 * Invisible Project:
   * The invisible project is the project that does not have Maven/Gradle but put the dependencies into the folder called `lib`. See the [GIF](https://github.com/Microsoft/vscode-java-test/issues/348#issuecomment-480687978)
+* Java 12 project
 
 ## Version
 
