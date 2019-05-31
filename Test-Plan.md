@@ -108,5 +108,6 @@ The following projects can be used **(but not limited to)**:
   - org.junit.jupiter.params.ParameterizedTest
   - org.junit.jupiter.api.RepeatedTest
   - org.junit.jupiter.api.TestFactory
+  - org.junit.jupiter.api.Nested
 - TestNG:
   - org.testng.annotations.Test
