@@ -64,7 +64,8 @@ The following projects can be used **(but not limited to)**:
 4. The test report is read-only. (Not prompt saving when closing it).
 5. The methods are categorized by classes.
 6. Can navigate to the method source from the report. 
-7. Can config the report position through `java.test.report.position`
+7. Can config the report position through `java.test.report.position`.
+8. Can config whether to automatically show the report after execution, default is `onFailure`. Other available values are: `always` and `never`.
 
 ## Test Status Bar
 1. Should show `Running Tests...` during running.
