@@ -56,6 +56,7 @@ The following projects can be used **(but not limited to)**:
 4. Click `Run Test` will run the tests
 5. Click `Debug Test` will debug tests
 6. Click the status icon should show the Test Report
+7. User can set the visibility of the Code Lens by using the setting `java.test.editor.enableShortcuts`
 
 ## Test Report
 1. Only show the filter button when necessary. For example, the `Failed` button will appear only when there are failed tests. All of them can filter the results correctly.
@@ -65,6 +66,8 @@ The following projects can be used **(but not limited to)**:
 5. The methods are categorized by classes.
 6. Can navigate to the method source from the report. 
 7. Can config the report position through `java.test.report.position`.
+    * When the report is not opened in the editor, reveal it as the setting specified.
+    * When the report is opened in the editor, just update the report and do not change its column.
 8. Can config whether to automatically show the report after execution, default is `onFailure`. Other available values are: `always` and `never`.
 
 ## Test Status Bar
