@@ -4,8 +4,8 @@ Only the files which are in the `test` scope will show the CodeLens in the edito
 
 |Project Kind|Configuration|
 |---|---|
-|Maven projects|Use [`<testSourceDirectory/>`](https://maven.apache.org/pom.html#Build_Element) to configure the test source paths.|
-|Gradle projects|Use [`sourceSets`](https://docs.gradle.org/current/userguide/java_plugin.html#source_sets) to configure the test source paths.|
+|Maven projects|Use [`<testSourceDirectory/>`](https://maven.apache.org/pom.html#Build_Element) to configure the test source paths. Default is `src/test/java`.|
+|Gradle projects|Use [`sourceSets`](https://docs.gradle.org/current/userguide/java_plugin.html#source_sets) to configure the test source paths. Default is `src/test/java`.|
 |Eclipse projects|All the source files will be treated as testable files.|
 |[Invisible projects](https://code.visualstudio.com/docs/java/java-project#_standalone-java-file-support)|All the source files will be treated as testable files.|
 
