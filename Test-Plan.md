@@ -112,6 +112,9 @@ The following projects can be used **(but not limited to)**:
   - org.junit.jupiter.params.ParameterizedTest
   - org.junit.jupiter.api.RepeatedTest
   - org.junit.jupiter.api.TestFactory
+  - org.junit.jupiter.api.TestTemplate
   - org.junit.jupiter.api.Nested
+  - org.junit.jupiter.api.TestTemplate
+  - [Meta Annotation](https://junit.org/junit5/docs/current/user-guide/#writing-tests-meta-annotations)
 - TestNG:
   - org.testng.annotations.Test
