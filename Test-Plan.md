@@ -101,7 +101,7 @@ The following projects can be used **(but not limited to)**:
   - view more details
 
 ## Test Discovery
-- For a Spring Boot project, if both `src/main/resource` and `src/test/resource` contain `application.properties` file, the test runner should pick the on in `src/test/resource`.
+- For a Spring Boot project, if both `src/main/resource` and `src/test/resource` contain `application.properties` file, the test runner should pick the one in `src/test/resource`.
 - Star import should also be supported. (For example, `import org.junit.*`)
 - JUnit 4:
   - org.junit.Test
