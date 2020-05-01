@@ -33,6 +33,7 @@ The value of `java.test.config` is an **object** or an **object array**, each ob
 | `vmargs` | Specify the extra options and system properties for the JVM | [] |
 | `args` | Specify the command line arguments which will be passed to the test runner | [] |
 | `env` | Specify the extra environment variables when running the tests | {} |
+| `sourcePaths` | Specify the extra source paths when debugging the tests | [] |
 
 ## Custom Configurations
 
