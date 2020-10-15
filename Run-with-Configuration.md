@@ -31,7 +31,7 @@ The value of `java.test.config` is an **object** or an **object array**, each ob
 | `name` | Specify the name of the configuration item | "" | 0.14.0 |
 | `workingDirectory` | Specify the working directory when running the tests | "${workspaceFolder}" | 0.14.0 |
 | `vmArgs` | Specify the extra options and system properties for the JVM | [] | 0.25.0 |
-| **(Deprecated)**<br/> ~`vmargs`~ | ~Specify the extra options and system properties for the JVM~ | ~[]~ | 0.14.0 |
+| **(Deprecated)**<br/> ~`vmargs`~ | ~Specify the extra options and system properties for the JVM~ | ~[]~ | ~0.14.0~ |
 | `args` | Specify the command line arguments which will be passed to the test runner | [] | 0.14.0 |
 | `env` | Specify the extra environment variables when running the tests | {} | 0.14.0 |
 | `sourcePaths` | Specify the extra source paths when debugging the tests | [] | 0.22.4 |
