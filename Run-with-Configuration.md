@@ -28,14 +28,16 @@ The value of `java.test.config` is an **object** or an **object array**, each ob
 
 | Property Name | Description | Default Value | Since |
 |---|---|---|---|
-| `name` | Specify the name of the configuration item | "" | 0.14.0 |
-| `workingDirectory` | Specify the working directory when running the tests | "${workspaceFolder}" | 0.14.0 |
-| `vmArgs` | Specify the extra options and system properties for the JVM | [] | 0.25.0 |
-| **(Deprecated)**<br/> ~`vmargs`~ | ~Specify the extra options and system properties for the JVM~ | ~[]~ | ~0.14.0~ |
 | `args` | Specify the command line arguments which will be passed to the test runner | [] | 0.14.0 |
+| `classPaths` | The classpaths defined in this setting will be appended to the resolved classpaths | [] | 0.33.0 |
 | `env` | Specify the extra environment variables when running the tests | {} | 0.14.0 |
 | `envFile` | Specify the absolute path to a file containing environment variable definitions | {} | 0.33.0 |
+| `modulePaths` | The modulepaths defined in this setting will be appended to the resolved modulepaths | [] | 0.33.0 |
+| `name` | Specify the name of the configuration item | "" | 0.14.0 |
+| `preLaunchTask` | Specify the label of a task specified in tasks.json (in the workspace's .vscode folder). The task will be launched before the start of testing | "" | 0.33.0 |
 | `sourcePaths` | Specify the extra source paths when debugging the tests | [] | 0.22.4 |
+| `vmArgs` | Specify the extra options and system properties for the JVM | [] | 0.25.0 |
+| `workingDirectory` | Specify the working directory when running the tests | "${workspaceFolder}" | 0.14.0 |
 
 ## Custom Configurations
 
