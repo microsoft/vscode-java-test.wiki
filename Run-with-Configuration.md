@@ -50,16 +50,3 @@ If you want to bypass any existing configurations, you can use the built-in conf
     "workingDirectory": "${workspaceFolder}"
 }
 ```
-
-## Q & A
-**Q: How can I migrate to the new `java.test.config` setting?**
-
-A: You can trigger the command `Java: Migrate Deprecated 'launch.test.json'` or create your own customized configuration and test it according to the above document. If everything is fine, then the `launch.test.json` can be removed.
-
-**Q: Can I keep using the original `launch.test.json` to run with customized configuration?**
-
-A: For now, yes. But it's highly recommended that you work with the new schema. `launch.test.json` is deprecated and will be completely removed from `0.16.0`.
-
-**Q: What will happen if I both have `java.test.config` setting and `launch.test.json` in my workspace?**
-
-A: `java.test.config` wins.
