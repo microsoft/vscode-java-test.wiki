@@ -1,6 +1,6 @@
 You can run tests with custom configuration. The configuration can be specified in `settings.json` using the key `java.test.config`.
 
-> It's recommended to save the test configuration as workspace settings. To open workspace settings, run command `Preference: Open Workspace Settings`. And click on the icon `{}` on the top right to show the source code of your settings.
+> It's recommended to save the test configuration as workspace settings. To open workspace settings, run command `Preferences: Open Workspace Settings (JSON)`.
 
 ## TL;DR
 Here is an example of the configuration schema:
