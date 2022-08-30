@@ -9,7 +9,6 @@ Here is an example of the configuration schema:
     {
         "name": "myConfiguration",
         "workingDirectory": "${workspaceFolder}",
-        "args": [ "-c", "com.test" ],
         "vmargs": [ "-Xmx512M" ],
         "env": { "key": "value" },
     },
@@ -38,6 +37,9 @@ The value of `java.test.config` is an **object** or an **object array**, each ob
 | `sourcePaths` | Specify the extra source paths when debugging the tests | [] | 0.22.4 |
 | `vmArgs` | Specify the extra options and system properties for the JVM | [] | 0.25.0 |
 | `workingDirectory` | Specify the working directory when running the tests | "${workspaceFolder}" | 0.14.0 |
+| `testKind` | Specify the targeting test framework for this test configuration. Supported values are `junit`, `testng` | "junit" | 0.37.0 |
+| `filters` | Specify the test filters | {} | 0.37.0 |
+| `filters.tags` | Specify the tags to be included or excluded. Tags having `!` as the prefix will be **excluded**. Note: This setting **only** takes effect when `testKind` is set to `junit` | [] | 0.37.0 |
 
 ## Custom Configurations
 
