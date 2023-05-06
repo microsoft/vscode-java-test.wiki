@@ -1,4 +1,4 @@
-### I cannot see the CodeLens in my test code, why?
+### I cannot see the test run button in the editor gutter, why?
 
 Only the files which are in the `test` scope will show the CodeLens in the editor. Here is how you can configure the `test` scope for different kinds of projects:
 
