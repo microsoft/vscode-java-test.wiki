@@ -29,6 +29,8 @@ The value of `java.test.config` is an **object** or an **object array**, each ob
 |---|---|---|---|
 | `args` | Specify the command line arguments which will be passed to the test runner | [] | 0.14.0 |
 | `classPaths` | The classpaths defined in this setting will be appended to the resolved classpaths | [] | 0.33.0 |
+| `coverage ` | The configurations for test coverage | {} | 0.41.0 |
+| `coverage.appendResult` | Whether the coverage result is appended. | true | 0.41.0 |
 | `env` | Specify the extra environment variables when running the tests | {} | 0.14.0 |
 | `envFile` | Specify the absolute path to a file containing environment variable definitions | {} | 0.33.0 |
 | `filters` | Specify the test filters | {} | 0.37.0 |
