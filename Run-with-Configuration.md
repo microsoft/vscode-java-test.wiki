@@ -43,6 +43,7 @@ The value of `java.test.config` is an **object** or an **object array**, each ob
 | `sourcePaths` | Specify the extra source paths when debugging the tests | [] | 0.22.4 |
 | `testKind` | Specify the targeting test framework for this test configuration. Supported values are `junit`, `testng` | "junit" | 0.37.0 |
 | `vmArgs` | Specify the extra options and system properties for the JVM | [] | 0.25.0 |
+| `when` | The when clause for matching tests by to determine if the configuration should be run with | "" | 0.41.0 |
 | `workingDirectory` | Specify the working directory when running the tests | <PROJECT_ROOT_PATH> | 0.14.0 |
 
 ## Custom Configurations
